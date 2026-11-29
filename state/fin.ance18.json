@@ -1,5 +1,5 @@
 {
-  "last_slot": "2026-11-28T20:00:00-05:00",
+  "last_slot": "2026-11-29T13:00:00-05:00",
   "posted": {
     "0001-single-01": {
       "media_id": "18487405435109798",
@@ -402,6 +402,12 @@
       "permalink": "https://www.instagram.com/p/DgTw4a7jYvl/",
       "posted_at": "2026-11-29T02:29:22.751228+00:00",
       "slot": "2026-11-28T20:00:00-05:00"
+    },
+    "0068-stat-cc-payoff": {
+      "media_id": "18125090008940478",
+      "permalink": "https://www.instagram.com/p/DgViO0KmRKn/",
+      "posted_at": "2026-11-29T19:02:20.379319+00:00",
+      "slot": "2026-11-29T13:00:00-05:00"
     }
   },
   "failed": {},
