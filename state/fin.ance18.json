@@ -1,5 +1,5 @@
 {
-  "last_slot": "2026-12-04T18:00:00-05:00",
+  "last_slot": "2026-12-05T20:00:00-05:00",
   "posted": {
     "0001-single-01": {
       "media_id": "18487405435109798",
@@ -420,6 +420,12 @@
       "permalink": "https://www.instagram.com/p/Dgi6WV6CbMD/",
       "posted_at": "2026-12-04T23:42:30.702043+00:00",
       "slot": "2026-12-04T18:00:00-05:00"
+    },
+    "0071-stat-hsa-20y": {
+      "media_id": "17921676039266122",
+      "permalink": "https://www.instagram.com/p/DglzZvnnFIA/",
+      "posted_at": "2026-12-06T02:40:04.959855+00:00",
+      "slot": "2026-12-05T20:00:00-05:00"
     }
   },
   "failed": {},
