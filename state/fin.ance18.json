@@ -1,5 +1,5 @@
 {
-  "last_slot": "2026-12-06T13:00:00-05:00",
+  "last_slot": "2026-12-06T20:00:00-05:00",
   "posted": {
     "0001-single-01": {
       "media_id": "18487405435109798",
@@ -432,6 +432,12 @@
       "permalink": "https://www.instagram.com/p/DgnkO71FOqI/",
       "posted_at": "2026-12-06T19:05:38.329236+00:00",
       "slot": "2026-12-06T13:00:00-05:00"
+    },
+    "0073-carousel-fix-my-budget-4200": {
+      "media_id": "18086250470724230",
+      "permalink": "https://www.instagram.com/p/DgoOnWoiA3R/",
+      "posted_at": "2026-12-07T01:13:44.958299+00:00",
+      "slot": "2026-12-06T20:00:00-05:00"
     }
   },
   "failed": {},
