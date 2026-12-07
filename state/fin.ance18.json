@@ -1,5 +1,5 @@
 {
-  "last_slot": "2026-12-06T20:00:00-05:00",
+  "last_slot": "2026-12-07T18:00:00-05:00",
   "posted": {
     "0001-single-01": {
       "media_id": "18487405435109798",
@@ -438,6 +438,12 @@
       "permalink": "https://www.instagram.com/p/DgoOnWoiA3R/",
       "posted_at": "2026-12-07T01:13:44.958299+00:00",
       "slot": "2026-12-06T20:00:00-05:00"
+    },
+    "0074-challenge-subscription": {
+      "media_id": "17932156545183428",
+      "permalink": "https://www.instagram.com/p/DgqoYrjCdN1/",
+      "posted_at": "2026-12-07T23:39:53.238590+00:00",
+      "slot": "2026-12-07T18:00:00-05:00"
     }
   },
   "failed": {},
